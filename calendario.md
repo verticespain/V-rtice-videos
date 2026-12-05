@@ -13,3 +13,7 @@
 | 2026-11-07 21:30 | videos/2026-11-07_chatgpt-memoria.mp4 | TikTok | Programado en Metricool |
 | 2026-11-08 14:00 | videos/2026-11-08_famosos-inversion.mp4 | TikTok | Programado en Metricool |
 | 2026-11-08 19:00 | videos/2026-11-08_ley-deepfakes.mp4 | TikTok | Programado en Metricool |
+| 2026-12-05 14:00 | videos/2026-12-05_cho-marcial-oasis-wildlife.mp4 | TikTok + Instagram | Publicado (Metricool) |
+| 2026-12-06 14:00 | videos/2026-12-06_cho-marcial-papas-mojo.mp4 | TikTok + Instagram | Programado en Metricool |
+| 2026-12-07 14:00 | videos/2026-12-07_cho-marcial-calima.mp4 | TikTok + Instagram | Programado en Metricool |
+| 2026-12-08 14:00 | videos/2026-12-08_cho-marcial-viento.mp4 | TikTok + Instagram | Programado en Metricool |
