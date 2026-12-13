@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;font:15px system-ui,sans-serif;background:#14110d;color:#f3ead8}
+#banner{background:#b3261e;color:#fff;padding:8px 14px;position:sticky;top:0;z-index:9}
+.pill{background:#fff;color:#b3261e;border-radius:99px;padding:2px 10px;font-weight:700;margin-left:8px}.pill.warn{background:#f5c542;color:#222}
+header{padding:10px 14px}h1{font-size:18px;margin:0 0 8px}nav button{margin-right:6px}
+button{background:#3a3226;color:#f3ead8;border:1px solid #6b5d46;border-radius:8px;padding:8px 12px;cursor:pointer}
+button:hover{background:#4d4232}button.on{background:#e0a92b;color:#1b1407;font-weight:700}
+main{display:flex;gap:18px;padding:0 14px 30px;flex-wrap:wrap}#escenario{flex:0 0 340px}#panel{flex:1 1 380px;min-width:320px}
+#phone{position:relative;width:340px;aspect-ratio:9/16;background:#000;border-radius:14px;overflow:hidden;border:2px solid #6b5d46}
+#vid{width:100%;height:100%;object-fit:cover}#hud{position:absolute;inset:0;padding:34px 10px 10px;pointer-events:none;font-size:13px}
+#hud .box{background:#000a;border-radius:8px;padding:6px 8px;margin-bottom:6px}
+.bar{height:8px;background:#444;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#7fd16a}
+.track{position:relative;height:20px;background:#ffffff22;margin:3px 0;border-radius:4px}.track i{position:absolute;top:0;height:100%;width:3%;background:#e0a92b;border-radius:4px;transition:left .1s}
+.track span{position:absolute;left:4px;top:2px;font-size:11px;color:#fff;text-shadow:0 0 2px #000}
+#sub{position:absolute;left:8px;right:8px;bottom:36px;background:#000c;padding:6px 8px;border-radius:8px;min-height:24px;text-align:center}
+#sub small{display:block;font-size:9px;color:#f5c542;letter-spacing:1px}#subtxt{font-weight:700}
+#sello{position:absolute;top:8px;right:8px;background:#b3261e;color:#fff;font-size:11px;font-weight:700;padding:3px 7px;border-radius:5px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}.grid{display:flex;gap:8px;flex-wrap:wrap}
+input[type=text],#msg{flex:1;padding:8px;border-radius:8px;border:1px solid #6b5d46;background:#221d15;color:inherit}
+ul{padding-left:18px;max-height:130px;overflow:auto;margin:4px 0}h2{margin:0 0 8px;font-size:17px}h3{margin:14px 0 4px;font-size:14px;color:#e0a92b}
+.note{font-size:12px;opacity:.8}label{font-size:13px}

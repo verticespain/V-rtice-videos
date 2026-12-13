@@ -1,0 +1,42 @@
+{
+  "_aviso": "DEMO GRABADA / PREVISUALIZACIÓN LOCAL. Nada de esto es una emisión real. Las tres tomas están pendientes de grabar.",
+  "voz": {
+    "politica": "Solo se usa la voz habitual de Cho si hay audio ORIGINAL ya disponible y autorizado por su titular. No se clona ni se sintetiza voz nueva, ni se usa otro locutor.",
+    "audio_original_autorizado_disponible": false
+  },
+  "tomas": [
+    {
+      "id": "toma1-finca", "formato": "Finca de Cho", "estado": "pendiente de grabar",
+      "clip_referencia": "../videos/2026-12-06_cho-marcial-papas-mojo.mp4",
+      "portada": "../portadas/2026-12-06_cho-marcial-papas-mojo.jpg",
+      "audio": null, "audio_autorizado": false,
+      "subtitulos_demo": [
+        {"t0": 0.5, "t1": 4, "text": "Bienvenidos a la finca (demo)."},
+        {"t0": 4, "t1": 9, "text": "Aquí el público manda: comida, agua, fuego, tiempo."},
+        {"t0": 9, "t1": 14, "text": "Todo esto es una simulación con botones manuales."}
+      ]
+    },
+    {
+      "id": "toma2-carrera", "formato": "Carrera de cabras por islas", "estado": "pendiente de grabar",
+      "clip_referencia": "../videos/2026-12-08_cho-marcial-viento.mp4",
+      "portada": "../portadas/2026-12-08_cho-marcial-viento.jpg",
+      "audio": null, "audio_autorizado": false,
+      "subtitulos_demo": [
+        {"t0": 0.5, "t1": 4, "text": "Siete islas, siete cabras (demo)."},
+        {"t0": 4, "t1": 9, "text": "El ánimo y el viento los pulsa una persona, a mano."},
+        {"t0": 9, "t1": 14, "text": "Sin regalos reales ni pagos."}
+      ]
+    },
+    {
+      "id": "toma3-consultorio", "formato": "Consultorio del porche", "estado": "pendiente de grabar",
+      "clip_referencia": "../videos/2026-12-07_cho-marcial-calima.mp4",
+      "portada": "../portadas/2026-12-07_cho-marcial-calima.jpg",
+      "audio": null, "audio_autorizado": false,
+      "subtitulos_demo": [
+        {"t0": 0.5, "t1": 4, "text": "Consultorio del porche (demo)."},
+        {"t0": 4, "t1": 9, "text": "Las preguntas de ejemplo son inventadas."},
+        {"t0": 9, "t1": 14, "text": "No es consejo médico ni profesional."}
+      ]
+    }
+  ]
+}

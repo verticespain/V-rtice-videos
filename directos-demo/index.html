@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Directos con IA · previsualización local (DEMO)</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="banner" role="alert"><b>DEMO GRABADA · PREVISUALIZACIÓN LOCAL</b> — No hay emisión real, ni TikTok, ni pagos, ni cuentas. <span class="pill" id="estado-emision">EMISIÓN REAL: NO</span></div>
+<header><h1>Directos de TikTok con IA · probador de formatos</h1>
+<nav id="tabs"><button data-f="finca" class="on">1 · Finca de Cho</button><button data-f="carrera">2 · Carrera de cabras por islas</button><button data-f="consultorio">3 · Consultorio del porche</button></nav></header>
+<main>
+ <section id="escenario">
+  <div id="phone">
+   <video id="vid" muted playsinline loop preload="metadata"></video>
+   <div id="hud"></div>
+   <div id="sub"><small>SUBTÍTULO DE DEMO</small><span id="subtxt"></span></div>
+   <div id="sello">DEMO · NO EN DIRECTO</div>
+  </div>
+  <div class="row"><button id="play">▶ Reproducir clip de referencia</button>
+   <label><input type="checkbox" id="orig"> Oír el audio propio del clip de referencia (es el de ese vídeo ya publicado, <u>no</u> la voz de la demo)</label></div>
+ </section>
+ <section id="panel">
+  <h2 id="ptitle"></h2>
+  <div id="controles" class="grid"></div>
+  <h3>Mando de chat simulado</h3>
+  <div class="row"><input id="msg" placeholder="Escribe un comentario de ejemplo…"><button id="send">Enviar (simulado)</button></div>
+  <ul id="chat"></ul>
+  <h3>Registro</h3><ul id="log"></ul>
+  <h3>Pista de la toma <span id="tomaestado" class="pill warn"></span></h3>
+  <p id="tomainfo"></p>
+  <div class="row"><label>Audio autorizado (local, no se sube): <input type="file" id="audiofile" accept="audio/*"></label>
+   <label><input type="checkbox" id="autoriza"> Confirmo que es audio ORIGINAL ya disponible y autorizado</label></div>
+  <audio id="aud" controls hidden></audio>
+  <p class="note">Sin audio autorizado la toma queda <b>solo con subtítulos de demo</b>. No se genera ni clona ninguna voz.</p>
+ </section>
+</main>
+<script src="logic.js"></script><script src="app.js"></script>
+</body></html>
