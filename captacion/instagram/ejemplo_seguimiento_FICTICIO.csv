@@ -1,0 +1,11 @@
+id,fecha_alta,usuario_ig,origen_solicitud,sector,necesidad,estado,siguiente_paso,fecha_siguiente_paso,baja,fecha_baja
+I-01,2026-12-14,@ficticio_cafeteria_01,story_1,hosteleria,web nueva con carta,info_enviada,preguntar si tiene dominio,2026-12-16,no,
+I-02,2026-12-14,@ficticio_taller_02,reel,automocion,web con contacto y mapa,presupuesto_pedido,enviar preguntas de alcance,2026-12-15,no,
+I-03,2026-12-15,@ficticio_peluqueria_03,story_2,belleza,reservas desde la web,presupuesto_enviado,seguimiento a los 3 dias,2026-12-18,no,
+I-04,2026-12-15,@ficticio_gestoria_04,dm_directo,servicios,web renovada,cierre,confirmar condiciones por DM,2026-12-17,no,
+I-05,2026-12-16,@ficticio_hotel_05,story_3,turismo,web en varios idiomas,cerrado_ganado,iniciar cuestionario con cliente,2026-12-19,no,
+I-06,2026-12-16,@ficticio_tienda_06,comentario,comercio,tienda online sencilla,info_enviada,esperar respuesta,2026-12-20,no,
+I-07,2026-12-17,@ficticio_surf_07,reel,turismo,web de reservas,cerrado_perdido,ninguno,,no,
+I-08,2026-12-17,@ficticio_fisio_08,story_1,salud,web con citas,baja,no contactar mas,,si,2026-12-18
+I-09,2026-12-18,@ficticio_platano_09,dm_directo,agricultura,web de venta directa,nuevo,responder info,2026-12-19,no,
+I-10,2026-12-18,@ficticio_gimnasio_10,story_2,deporte,web con clases y horarios,nuevo,responder info,2026-12-19,no,
