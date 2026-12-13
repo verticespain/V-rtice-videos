@@ -1,0 +1,19 @@
+html,body{margin:0;height:100%;overflow:hidden;background:transparent}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;font-family:system-ui,"Segoe UI",sans-serif;color:#fff;overflow:hidden}
+#fondo{position:absolute;inset:0;background-size:cover;background-position:center}
+#fondo.oscuro{background-color:#14110d}
+#fondo.portada-papas{background-image:url(../portadas/2026-12-06_cho-marcial-papas-mojo.jpg)}
+#fondo.portada-viento{background-image:url(../portadas/2026-12-08_cho-marcial-viento.jpg)}
+#fondo.portada-calima{background-image:url(../portadas/2026-12-07_cho-marcial-calima.jpg)}
+.oculto{opacity:0;pointer-events:none}
+#rotulo,#pregunta,#resultados,#rubia,#pausa{position:absolute;transition:opacity .25s}
+#rotulo{left:60px;right:60px;top:150px;background:#000b;border-left:14px solid #e0a92b;padding:22px 30px;font-size:54px;font-weight:800;border-radius:14px}
+#pregunta{left:60px;right:60px;top:380px;background:#fff;color:#1b1407;padding:30px 36px;font-size:60px;font-weight:800;border-radius:24px;line-height:1.15}
+#resultados{left:60px;right:60px;bottom:330px;background:#000c;padding:26px 30px;border-radius:24px}
+#resultados .fila{display:flex;align-items:center;margin:9px 0;font-size:38px;font-weight:700}
+#resultados .n{width:290px}#resultados .b{flex:1;height:34px;background:#ffffff26;border-radius:17px;overflow:hidden}
+#resultados .b i{display:block;height:100%;background:#e0a92b;transition:width .4s}#resultados .p{width:150px;text-align:right}
+#rubia{left:60px;bottom:120px;max-width:700px;background:#fff;color:#1b1407;border-radius:30px;padding:22px 32px;font-size:50px;font-weight:700}
+#rubia b{display:block;font-size:28px;color:#b3261e;letter-spacing:1px;text-transform:uppercase}
+#pausa{inset:0;background:#14110df2;display:flex;align-items:center;justify-content:center;text-align:center;font-size:96px;font-weight:800}
+#pausa:not(.oculto),#rotulo:not(.oculto),#pregunta:not(.oculto),#resultados:not(.oculto),#rubia:not(.oculto){opacity:1}

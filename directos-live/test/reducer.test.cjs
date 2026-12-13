@@ -1,0 +1,17 @@
+const assert = require('node:assert'); const L = require('../live.js');
+let s = L.initial(); assert.strictEqual(Object.keys(s.votos).length, 8); assert.ok('La Graciosa' in s.votos);
+s = L.reduce(s, { type: 'voto', isla: 'La Graciosa', delta: 5 }); assert.strictEqual(s.votos['La Graciosa'], 5);
+s = L.reduce(s, { type: 'voto', isla: 'La Graciosa', delta: -9 }); assert.strictEqual(s.votos['La Graciosa'], 0, 'no baja de 0');
+const t = L.reduce(s, { type: 'voto', isla: 'Atlantis', delta: 1 }); assert.strictEqual(t, s, 'isla desconocida ignorada');
+s = L.reduce(s, { type: 'rotulo', texto: 'x'.repeat(500) + '\n', visible: true }); assert.strictEqual(s.rotulo.texto.length, 80);
+s = L.reduce(s, { type: 'rotuloVisible', visible: true }); assert.ok(s.rotulo.visible);
+s = L.reduce(s, { type: 'pregunta', texto: '', visible: true }); assert.strictEqual(s.pregunta.visible, true); s = L.reduce(s, { type: 'preguntaVisible', visible: true }); assert.strictEqual(s.pregunta.visible, false, 'sin texto no se muestra');
+s = L.reduce(s, { type: 'rubia', id: 'risa', ts: 1 }); assert.strictEqual(s.rubia.id, 'risa'); assert.strictEqual(L.reduce(s, { type: 'rubia', id: 'zzz' }), s);
+s = L.reduce(s, { type: 'voto', isla: 'Tenerife', delta: 3 }); s = L.reduce(s, { type: 'voto', isla: 'El Hierro', delta: 1 });
+const p = L.porcentajes(s.votos); assert.strictEqual(p['Tenerife'], 75); assert.strictEqual(L.porcentajes(L.initial().votos)['Tenerife'], 0);
+s = L.reduce(s, { type: 'pausa', valor: true }); assert.ok(s.pausa);
+assert.strictEqual(L.reduce(s, { type: 'reiniciar' }), s, 'reinicio sin confirmar no hace nada'); assert.strictEqual(L.reduce(s, { type: 'reiniciar', confirm: 'true' }), s);
+const r = L.reduce(s, { type: 'reiniciar', confirm: true }); assert.strictEqual(r.votos['Tenerife'], 0); assert.strictEqual(r.pausa, false); assert.strictEqual(r.rotulo.texto, ''); assert.ok(r.seq > s.seq);
+assert.strictEqual(L.reduce(s, { type: 'fondo', valor: 'http://evil' }), s);
+assert.strictEqual(L.reduce(s, { type: 'pagar' }), s);
+console.log('reducer OK');

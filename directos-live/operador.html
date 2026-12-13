@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Control del presentador</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="operador.css"></head>
+<body>
+<header><b>CONTROL DEL PRESENTADOR</b> <span id="conexion" class="pill">escena: sin señal</span> <span class="pill ok">Sin cuentas · sin pagos · sin micrófono aquí</span></header>
+<main>
+<section><h2>Rótulo</h2><input id="rotuloIn" maxlength="80" placeholder="Texto del rótulo">
+ <div class="row"><button id="rotuloMostrar">Mostrar</button><button id="rotuloOcultar">Ocultar</button></div></section>
+<section><h2>Pregunta</h2><input id="preguntaIn" maxlength="160" placeholder="Pregunta del directo">
+ <div class="row"><button id="preguntaMostrar">Mostrar</button><button id="preguntaOcultar">Ocultar</button></div></section>
+<section class="ancha"><h2>Votación manual por isla <small>(cuenta tú los votos; nada se recibe de TikTok)</small></h2><div id="islas"></div>
+ <div class="row"><button id="resMostrar">Mostrar resultados</button><button id="resOcultar">Ocultar resultados</button></div></section>
+<section><h2>Reacción de la Rubia</h2><div id="rubias" class="row"></div><button id="rubiaOff">Quitar reacción</button></section>
+<section><h2>Escena</h2><div class="row"><button id="pausaOn">⏸ Pausa</button><button id="pausaOff">▶ Reanudar</button></div>
+ <label>Fondo (imagen fija): <select id="fondo"></select></label>
+ <div class="row"><button id="reiniciar" class="peligro">Reiniciar…</button><button id="reiniciarOk" class="peligro" hidden>Confirmar reinicio (5 s)</button></div>
+ <p class="note">Reiniciar borra votos, rótulo, pregunta y pausa.</p></section>
+</main>
+<script src="live.js"></script><script src="operador.js"></script></body></html>
