@@ -6,7 +6,7 @@ const t = L.reduce(s, { type: 'voto', isla: 'Atlantis', delta: 1 }); assert.stri
 s = L.reduce(s, { type: 'rotulo', texto: 'x'.repeat(500) + '\n', visible: true }); assert.strictEqual(s.rotulo.texto.length, 80);
 s = L.reduce(s, { type: 'rotuloVisible', visible: true }); assert.ok(s.rotulo.visible);
 s = L.reduce(s, { type: 'pregunta', texto: '', visible: true }); assert.strictEqual(s.pregunta.visible, true); s = L.reduce(s, { type: 'preguntaVisible', visible: true }); assert.strictEqual(s.pregunta.visible, false, 'sin texto no se muestra');
-s = L.reduce(s, { type: 'rubia', id: 'risa', ts: 1 }); assert.strictEqual(s.rubia.id, 'risa'); assert.strictEqual(L.reduce(s, { type: 'rubia', id: 'zzz' }), s);
+s = L.reduce(s, { type: 'rubia', id: 'mee', ts: 1 }); assert.strictEqual(s.rubia.id, 'mee'); assert.strictEqual(L.reduce(s, { type: 'rubia', id: 'zzz' }), s);
 s = L.reduce(s, { type: 'voto', isla: 'Tenerife', delta: 3 }); s = L.reduce(s, { type: 'voto', isla: 'El Hierro', delta: 1 });
 const p = L.porcentajes(s.votos); assert.strictEqual(p['Tenerife'], 75); assert.strictEqual(L.porcentajes(L.initial().votos)['Tenerife'], 0);
 s = L.reduce(s, { type: 'pausa', valor: true }); assert.ok(s.pausa);

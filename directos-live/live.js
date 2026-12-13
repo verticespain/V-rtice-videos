@@ -4,12 +4,12 @@
   else root.Live = factory();
 })(typeof self !== 'undefined' ? self : this, function () {
   const ISLAS = ['El Hierro', 'La Palma', 'La Gomera', 'Tenerife', 'Gran Canaria', 'Fuerteventura', 'Lanzarote', 'La Graciosa'];
-  const REACCIONES = [
-    { id: 'risa', emoji: '😂', texto: 'Jajaja, ¡Cho!' },
-    { id: 'ay', emoji: '🙄', texto: 'Ay, Cho…' },
-    { id: 'bien', emoji: '👏', texto: '¡Eso es!' },
-    { id: 'sorpresa', emoji: '😮', texto: '¡¿Qué dices?!' },
-    { id: 'duda', emoji: '🤨', texto: 'Mmm… no sé yo.' }
+  const REACCIONES = [ // Rubia = la cabra dorada de los episodios. Solo rótulo de texto; no hay arte aislado de ella en el repo.
+    { id: 'mee', emoji: '🐐', texto: '¡Meeee!' },
+    { id: 'sorda', emoji: '🙉', texto: '(se hace la sorda)' },
+    { id: 'brinco', emoji: '✨', texto: '¡Qué brinco!' },
+    { id: 'ay', emoji: '🙄', texto: 'Mmm… no sé yo.' },
+    { id: 'cari', emoji: '💛', texto: '¡Esa es mi Rubia!' }
   ];
   const FONDOS = ['transparente', 'oscuro', 'portada-papas', 'portada-viento', 'portada-calima']; // portadas = imágenes fijas del repo, no clips
   const MAX = { rotulo: 80, pregunta: 160 };

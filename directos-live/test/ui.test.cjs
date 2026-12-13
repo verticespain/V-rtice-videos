@@ -16,11 +16,11 @@ const B = 'http://localhost:8765/directos-live/';
   // operador → escena
   await op.fill('#rotuloIn', 'Hoy: ¿qué isla gana?'); await op.click('#rotuloMostrar'); await sc.waitForFunction(() => document.getElementById('rotulo').textContent.includes('qué isla'));
   assert.ok(await vis('rotulo'));
-  await op.fill('#preguntaIn', '¿Mejor isla para el queso?'); await op.click('#preguntaMostrar'); await sc.waitForFunction(() => !document.getElementById('pregunta').classList.contains('oculto')); assert.match(await sc.locator('#pregunta').innerText(), /queso/);
+  await op.fill('#preguntaIn', '¿Mejor isla para el queso?'); await op.click('#preguntaMostrar'); await sc.waitForFunction(() => !document.getElementById('pregunta').classList.contains('oculto')); assert.match(await sc.locator('#pregunta').innerText(), /queso/i);
   await op.click('#voto-7-5'); await op.click('#voto-7-1'); await op.click('#voto-3-5'); await op.click('#resMostrar');
   await sc.waitForFunction(() => !document.getElementById('resultados').classList.contains('oculto'));
   const res = await sc.locator('#resultados').innerText(); assert.match(res, /La Graciosa\s+6 · 55%/); assert.match(res, /Tenerife\s+5 · 45%/);
-  await op.click('#rubia-risa'); await sc.waitForFunction(() => !document.getElementById('rubia').classList.contains('oculto')); assert.match(await sc.locator('#rubia').innerText(), /La Rubia[\s\S]*Jajaja/i);
+  await op.click('#rubia-mee'); await sc.waitForFunction(() => !document.getElementById('rubia').classList.contains('oculto')); assert.match(await sc.locator('#rubia').innerText(), /RUBIA[\s\S]*Meeee/);
   await op.click('#rubiaOff'); await sc.waitForFunction(() => document.getElementById('rubia').classList.contains('oculto'));
   await op.selectOption('#fondo', 'portada-viento'); await sc.waitForFunction(() => document.getElementById('fondo').className === 'portada-viento');
   await op.click('#pausaOn'); await sc.waitForFunction(() => !document.getElementById('pausa').classList.contains('oculto'));
