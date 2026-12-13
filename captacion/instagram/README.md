@@ -9,5 +9,6 @@
 | `medicion.md` | Cómo medir solicitudes, presupuestos y cierres sin duplicar. |
 | `validar_csv.py` | Valida cualquiera de los CSV (`python3 -I validar_csv.py archivo.csv`). |
 
-Pendiente de Manu: URL oficial del cuestionario (no está en el proyecto, no se ha enlazado).
+Ficha (Google Forms, solo para rellenar): https://docs.google.com/forms/d/e/1FAIpQLSeLsU3gvQaqE5L7-Zm3X3hvCKia4saTLkHawdfgd6g5C2CEbg/viewform
+Se ofrece únicamente por DM a quien ya quiere avanzar; no se envían respuestas de prueba.
 Este repositorio es público: **nunca subir aquí datos reales de interesados**.

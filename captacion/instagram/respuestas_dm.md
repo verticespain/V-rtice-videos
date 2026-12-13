@@ -13,8 +13,10 @@ Solo se responde a quien escribe primero. No se contacta en frío. Sustituir `[n
 
 *Registro:* estado `presupuesto_pedido`; siguiente paso: «enviar preguntas de alcance» → al responder y enviarse la propuesta, `presupuesto_enviado`. La propuesta la prepara y envía Manu; ningún precio sale de esta plantilla.
 
+> **Solo para quien ya ha decidido avanzar.** No enviar la ficha en las respuestas 1 y 2 ni en piezas públicas. Si dudan, seguir con la información por mensaje. No se envía hasta que Manu confirme las condiciones.
+
 ## 3) Prefiere cerrar («vale, lo quiero», «¿cómo seguimos?»)
-> ¡Genial, gracias por la confianza! Antes de nada, Manu confirmará contigo por mensaje las condiciones de lo acordado para que todo quede claro. Después te pasamos un cuestionario corto para recoger lo que necesitamos de tu negocio [ENLACE: solo cuando la URL oficial esté verificada; hasta entonces te lo pedimos por mensaje]. Cualquier duda, aquí estamos.
+> ¡Genial, gracias por la confianza! Antes de nada, Manu confirmará contigo por mensaje las condiciones de lo acordado para que todo quede claro. Después te pasamos un cuestionario corto para recoger lo que necesitamos de tu negocio Aquí tienes la ficha para rellenar: https://docs.google.com/forms/d/e/1FAIpQLSeLsU3gvQaqE5L7-Zm3X3hvCKia4saTLkHawdfgd6g5C2CEbg/viewform. Cualquier duda, aquí estamos.
 
 *Registro:* estado `cierre`; siguiente paso: «confirmar condiciones por DM» → `cerrado_ganado` solo cuando Manu lo confirme.
 

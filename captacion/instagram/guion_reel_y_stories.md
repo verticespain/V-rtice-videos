@@ -23,12 +23,12 @@
 
 **Story 2 — Qué incluye una web básica (sin precios).** Lista en 3 líneas: «Quién eres · Dónde estás · Cómo contactarte». Sticker de pregunta: «¿Qué tipo de negocio tienes?» · CTA: «Escríbenos WEB».
 
-**Story 3 — Cierre.** Texto: «Hablamos sin compromiso. Escríbenos WEB y te respondemos por mensaje». Sticker de enlace **no** hasta verificar la URL oficial del cuestionario (ver abajo).
+**Story 3 — Cierre.** Texto: «Hablamos sin compromiso. Escríbenos WEB y te respondemos por mensaje». **Sin sticker de enlace**: la ficha no se ofrece en piezas públicas.
 
 ## Cuestionario
 
-URL oficial: **`[PENDIENTE — Manu: pegar aquí la URL cuando la confirme]`**.
-Este proyecto no contiene ninguna URL de cuestionario, así que no se ha enlazado. Mientras tanto, las respuestas piden los datos necesarios por mensaje (ver `respuestas_dm.md`).
+Ficha pública para rellenar (Google Forms): https://docs.google.com/forms/d/e/1FAIpQLSeLsU3gvQaqE5L7-Zm3X3hvCKia4saTLkHawdfgd6g5C2CEbg/viewform
+Se ofrece **solo por mensaje directo y solo a quien ya quiere avanzar** (respuesta 3 de `respuestas_dm.md`). Nunca en el Reel, las stories, la bio ni los comentarios. Quien solo pide info o presupuesto recibe preguntas por mensaje, no la ficha.
 
 ## Antes de publicar (lista de comprobación)
 - [ ] Manu aprueba guion y textos.
